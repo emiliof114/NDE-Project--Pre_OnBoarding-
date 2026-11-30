@@ -1,4 +1,4 @@
-# NDE Weld Radiograph Pipeline (Pre-Onboarding)
+# NDE Weld Radiograph Pipeline
 
 End-to-end practice project for nondestructive evaluation (NDE): load real weld X-ray images, trust and explore ground-truth labels, preprocess, detect defects, score against GT, and estimate Probability of Detection (POD) vs size.
 
