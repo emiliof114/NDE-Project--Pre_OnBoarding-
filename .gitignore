@@ -1,0 +1,33 @@
+# GDXray data — research/education only, NO redistribution (Mery et al. 2015)
+data/
+
+# Generated outputs (plots, caches, intermediate arrays)
+results/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Env / secrets
+.env
+.env.*
+*.pem
